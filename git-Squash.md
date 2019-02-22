@@ -1,5 +1,7 @@
 
 # How to Squash 3 commits into 1?
+***
+
 ### do git log and see the commits you want to squash is commited firt.
 if you want squash top 3 commits from your head,
 Use this command,
