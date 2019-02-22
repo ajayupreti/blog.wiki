@@ -11,4 +11,4 @@ Here the tilde ~ symbol with 3 pick the top latest three commits and it will pop
 If your commit is not appearing then do git log and see, if not then
 
 git add files
-git commit -m 'your commit'
+`git commit -m 'your commit'`
