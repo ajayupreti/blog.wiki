@@ -1,9 +1,9 @@
 
 Is it good to list as many as possible keywords for a package (hundred?) or this is a bad approach?
 
-You should only use keywords that are relevant to your module and that you would expect people to use while searching for a module like yours.
+`You should only use keywords that are relevant to your module and that you would expect people to use while searching for a module like yours.`
 
-So if you have a module that uses twitter and has a promise-based api then you may use keywords like "twitter" and "promise" but you shouldn't use irrelevant keywords just to spam the search results.
+`So if you have a module that uses twitter and has a promise-based api then you may use keywords like "twitter" and "promise" but you shouldn't use irrelevant keywords just to spam the search results.`
 
 I cannot think of any legitimate reason to need that many keywords.
 
