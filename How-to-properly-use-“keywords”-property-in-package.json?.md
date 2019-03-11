@@ -11,7 +11,7 @@ How to list keywords properly?
 
 This is an example from my own module, caught - which, as you can see, uses 4 keywords:
 
-`{`
+javascript`{`
   `"name": "caught",`
   `"version": "0.1.1",`
   `"description": "Avoids UnhandledPromiseRejectionWarning and PromiseRejectionHandledWarning",`
