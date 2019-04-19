@@ -1,7 +1,7 @@
 # INTRODUCTION
 React is a user interface framework developed by Facebook. It has a quickly growing developer adoption rate and was ranked as the most loved language or technology in the 2017 StackOverflow developer survey. This article will walk you through setting up your first React app and assumes you are familiar with text editors and command line navigation. We will be using the Node package manager (npm), so you will need to have Node installed.
 
-# 1. SET UP THE BOILERPLATE APPLICATION
+## 1. SET UP THE BOILERPLATE APPLICATION
 
 It is possible to manually create a React app, but Facebook has created a node module create-react-app to generate a boilerplate version of a React application.
 
