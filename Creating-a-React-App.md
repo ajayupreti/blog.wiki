@@ -48,3 +48,45 @@ This file outlines all the settings for the React app.
 * dependencies contains all the required node modules and versions required for the application. Here, it contains two dependencies, which allow us to use react and react-dom in our JavaScript. In the screenshot above, the react version specified is ^15.5.4. This means that npm will install the most recent major version matching 15.x.x. In contrast, you may also see something like ~1.2.3 in package.json, which will only install the most recent minor version matching 1.2.x.
 * devDependencies contains useful node modules and versions for using the React app in a development environment. Here, it contains one dependency, react-scripts, which provides a set of useful development scripts for working with React.
 * scripts specifies aliases that you can use to access some of the react-scripts commands in a more efficient manner. For example running npm test in your command line will run react-scripts test --env=jsdom behind the scenes.
+
+### node_modules
+
+This directory contains dependencies and sub-dependencies of packages used by the current React app, as specified by package.json. If you take a look, you may be surprised by how many there are.
+
+Running ls -1 | wc -l within the node_modules/ directory will yield more than 800 subfolders. This folder is automatically added to the .gitignore for good reason! Don’t worry, even with all these dependencies, the basic app will only be around 50 KB after being minified and compressed for production.
+
+### package-lock.json
+
+This file contains the exact dependency tree installed in node_modules/. This provides a way for teams working on private apps to ensure that they have the same version of dependencies and sub-dependencies. It also contains a history of changes to package.json, so you can quickly look back at dependency changes.
+
+### public
+
+This directory contains assets that will be served directly without additional processing by web pack. index.html provides the entry point for the web app. You will also see a favicon (header icon) and a manifest.json.
+
+The manifest file configures how your web app will behave if it is added to an Android user’s home screen (Android users can “shortcut” web apps and load them directly from the Android UI). You can read more about it here.
+
+### src
+
+This contains the JavaScript that will be processed by webpack and is the heart of the React app. Browsing this folder, you see the main App JavaScript component (App.js), its associated styles (App.css), and test suite (App.test.js). index.js and its styles (index.css) provide an entry into the App and also kicks off the registerServiceWorker.js. This service worker takes care of caching and updating files for the end-user. It allows for offline capability and faster page loads after the initial visit. More on this methodology is available here (https://goo.gl/KwvDNy).
+
+As your React app grows, it is common to add a components/ directory to organize components and component-related files and a views directory to organize React views and view-related files.
+
+## 3. STARTING THE REACT APP DEVELOPMENT SERVER
+
+As was stated in the success message when you ran create-react-app, you just need to run npm start in your app directory to begin serving the development server. It should auto-open a tab in your browser that points to http://localhost:3000/ (if not, manually visit that address). You will be greeted with the React welcome banner:
+
+![](https://s3.amazonaws.com/codecademy-content/programs/react/creating-a-react-app/react_demo.png)
+
+As stated, any changes to the source code will live-update here. Let’s see that in action.
+
+Leave the current terminal tab running (it’s busy serving the React app) and open src/App.js in your favorite text editor. You’ll see what looks like a mashup of JavaScript and HTML. This is JSX, which is how React adds XML syntax to JavaScript. It provides an intuitive way to build React components and is compiled to JavaScript at runtime. We’ll delve deeper into this in other content, but for now, let’s make a simple edit and see the update in the browser.
+
+Change the main paragraph text to read: Hello Codecademy! in App.js and save the file.
+
+![](https://s3.amazonaws.com/codecademy-content/programs/react/creating-a-react-app/react_app_js.png)
+
+If you left the terminal running, you should be able to switch over to your browser and see the update:
+
+![](https://s3.amazonaws.com/codecademy-content/programs/react/creating-a-react-app/react_demo_updated.png)
+
+Congratulations! You’re now up and running with React. You can clean up any unnecessary files and begin adding functionality for your application.
