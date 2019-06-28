@@ -1,6 +1,8 @@
-List of Git commands
+# List of Git commands
 git status : To check status
+
 git add . : To add all files
+
 git add FilePath : To add specific file
 git commit -m "Desc" : To commit added files
 git push origin branch : To push branch on github
